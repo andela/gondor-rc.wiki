@@ -8,7 +8,7 @@
 
 ## PR Description Template (Markdown)
 
-The description should contain the following headings and the related content:
+It is recommended that each PR include just one commit and changes be itemized in the PR's description for easier review. The description should contain the following headings and the related content:
 
     #### What does this PR do?
     #### Description of Task to be completed?
