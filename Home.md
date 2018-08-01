@@ -2,7 +2,7 @@
 
 Explore our wiki pages to understand the contribution workflow better.
  
-Pivotal Tracker (PT) is the project management tool used for this project and most conventions include a way to link contribution/changes with PT stories.
+Pivotal Tracker (PT) is the project management tool used for this project and most conventions used for this project include a way to link contribution/changes with PT stories.
 
 Follow these links to navigate through the convention pages:
 * [Branch Naming Convention](https://github.com/andela/gondor-rc/wiki/Branch-Naming-Convention)
