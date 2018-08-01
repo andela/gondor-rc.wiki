@@ -8,10 +8,13 @@ Branch names should follow this format:
 
 `chore/111504508/save-the-world`
 
-The story type indicates the context of the branch and should be written in full and with lowercase letters:
+The story type indicates the context of the branch and should be written in full and with lowercase letters. Story types include:
 
-feature
-chore
-bug
-release
-The story description is a summary about the purpose of the branch.It is delimited with hyphen (-). For example, travis-ci-setup
+* feature - (:star:)
+* chore - (:gear:)
+* bug - (:beetle:)
+* release - (:checkered_flag:)
+
+The story description is a summary of the purpose of the branch. Words should be separated with hyphens (-). Find an example below:
+
+`travis-ci-setup`.
