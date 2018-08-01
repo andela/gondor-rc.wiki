@@ -12,7 +12,7 @@ These rules are adopted from [the AngularJS commit convention](https://docs.goog
 
 #### Message Header
 ***
-The message header is a single line that contains succinct description of the change containing a **type**, an optional **scope** and a **subject**.
+The message header is a single line that contains a succinct description of the change containing a **type**, an optional **scope** and a **subject**.
 
 ##### `<type>`
 This describes the kind of change that this commit is providing.
