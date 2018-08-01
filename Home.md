@@ -1,3 +1,3 @@
 ## Welcome to the gondor-rc wiki!
 
-Explore the other pages to understand the team workflow better.
+Explore our wiki pages to understand the contribution workflow better.
