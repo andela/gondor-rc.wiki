@@ -1,0 +1,1 @@
+&copy; Gondor RC :fire:
